@@ -18,9 +18,9 @@ The validator has no UI at this point. We plan to have one by end of February. F
 
 By default the validator will have TAs installed for AFRINIC, APNIC, LACNIC, RIPE NCC, but not ARIN. You can add ARIN's TAL (or any other) by uploading files through the API here.
 
-You can then download the validated ROAs as export.csv or export.json. The format of these files is the same as the format used in the RIPE NCC RPKI Validator 2.x. Note, however, that these files will be empty until validation for each Trust Anchors has been completed. Validation for a Trust Anchor is considered completed once all the repositories found in the hierarchy have been tried - in other words if a delegated CA is unavailable the validator will report 'ready' only once it has been tried. Subsequent validation runs will re-try these repositories automatically.
+You can then download the validated ROAs as [export.csv](http://localhost:8080/export.csv) or [export.json](http://localhost:8080/export.json). The format of these files is the same as the format used in the RIPE NCC RPKI Validator 2.x. Note, however, that these files will be empty until validation for each Trust Anchors has been completed. Validation for a Trust Anchor is considered completed once all the repositories found in the hierarchy have been tried - in other words if a delegated CA is unavailable the validator will report 'ready' only once it has been tried. Subsequent validation runs will re-try these repositories automatically.
 
-If you want to see a full list of all validated Trust Anchors, and all RPKI objects found, you can look here, if you're only interested in ROAs look here instead.
+If you want to see a full list of all validated Trust Anchors, and all RPKI objects found, you can look [here](http://localhost:8080/rpki-objects/), if you're only interested in ROAs look [here](http://localhost:8080/roas/validated) instead.
 
 We are currently still working (or planning work) on the following:
 * UI - expected in February
@@ -30,3 +30,11 @@ We are currently still working (or planning work) on the following:
 ### Running the RTR Server
 
 Install the [rpki-rtr-server.noarch.rpm](https://lirportal.ripe.net/certification/content/static/statistics/validator-3/rpki-rtr-server.noarch.rpm) on a RH/Centos 7 test server
+
+Installation is done much as described above..
+
+Reasoning to use a separate RPM for this component:
+* You may not need to run it, if you'd rather use .csv or .json
+* If you do use it, you may want to run multiple instances for redundancy. The RPKI-RTR-Server keeps state if the validator is unavailable
+
+We are still debugging an issue w.r.t. deltas. And we are working on making sure the server downgrades to version 0 (from 1) when needed.
