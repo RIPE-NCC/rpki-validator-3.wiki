@@ -5,7 +5,9 @@ At RIPE NCC we are hard at work on the RIPE NCC RPKI Valdator 3. It is not quite
 The easiest way to get started is by installing [rpki-validator-3.noarch.rpm](https://lirportal.ripe.net/certification/content/static/statistics/validator-3/rpki-validator-3.noarch.rpm) on a RH/Centos 7 test system as follows:
 
   `sudo rpm -i rpki-validator-3.noarch.rpm`
+
   `sudo systemctl enable rpki-validator-3`
+
   `sudo systemctl start rpki-validator-3`
 
 You can monitor logs using:
