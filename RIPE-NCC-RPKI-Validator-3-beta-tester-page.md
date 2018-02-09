@@ -2,7 +2,7 @@
 
 At RIPE NCC we are hard at work on the RIPE NCC RPKI Valdator 3. It is not quite ready for a public release yet, but if you want to help us beta test, keep reading! Please let me know what you think at tim_at_ripe.net, or just create an issue here.
 
-The easiest way to get started is by installing [rpki-validator-3.0beta-122.noarch.rpm](https://lirportal.ripe.net/certification/content/static/statistics/validator-3/rpki-validator-3.0beta-122.noarch.rpm) on a RH/Centos 7 test system as follows:
+The easiest way to get started is by installing [rpki-validator-3.0beta-127.noarch.rpm](https://lirportal.ripe.net/certification/content/static/statistics/validator-3/rpki-validator-3.0beta-127.noarch.rpm) on a RH/Centos 7 test system as follows:
 
   `sudo rpm -i rpki-validator-3.noarch.rpm`
 
@@ -29,7 +29,7 @@ We are currently still working (or planning work) on the following:
 
 ### Running the RTR Server
 
-Install the [rpki-rtr-server-3.0beta-122.noarch.rpm](https://lirportal.ripe.net/certification/content/static/statistics/validator-3/rpki-rtr-server-3.0beta-122.noarch.rpm) on a RH/Centos 7 test server
+Install the [rpki-rtr-server-3.0beta-127.noarch.rpm](https://lirportal.ripe.net/certification/content/static/statistics/validator-3/rpki-rtr-server-3.0beta-127.noarch.rpm) on a RH/Centos 7 test server
 
 Installation is done much as described above..
 
