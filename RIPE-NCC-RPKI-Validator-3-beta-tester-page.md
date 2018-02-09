@@ -1,11 +1,14 @@
 ### Bleeding Edge Builds
 
 We set up a repository with Centos7 RPMs that gets updated whenever we have a new successful build of the master branch. You can add the repository to your system as follows:
- `yum-config-manager --add-repo https://lirportal.ripe.net/certification/content/static/rpki-repositories/ripencc-rpki-bleeding-edge/ripencc-rpki-bleeding-edge.repo`
+
+ `sudo yum-config-manager --add-repo https://lirportal.ripe.net/certification/content/static/rpki-repositories/ripencc-rpki-bleeding-edge/ripencc-rpki-bleeding-edge.repo`
 
 You can then install the RPKI Validator and RPKI-RTR server:
- `yum install rpki-validor`
- `yum install rpki-rtr-server`
+
+ `sudo yum install rpki-validor`
+
+ `sudo yum install rpki-rtr-server`
 
 Note:
 * we plan to create release-candidate and stable repositories later
