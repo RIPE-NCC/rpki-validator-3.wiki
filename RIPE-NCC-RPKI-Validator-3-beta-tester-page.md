@@ -1,10 +1,23 @@
+### Bleeding Edge Builds
+
+We set up a repository with Centos7 RPMs that gets updated whenever we have a new successful build of the master branch. You can add the repository to your system as follows:
+ `yum-config-manager --add-repo https://lirportal.ripe.net/certification/content/static/rpki-repositories/ripencc-rpki-bleeding-edge/ripencc-rpki-bleeding-edge.repo`
+
+You can then install the RPKI Validator and RPKI-RTR server:
+ `yum install rpki-validor`
+ `yum install rpki-rtr-server`
+
+Note:
+* we plan to create release-candidate and stable repositories later
+* we don't mean to single out Centos7, but since this is what we use internally it's what we can provide easily at this point
+* we expect that from next week, we can also provide a generic build
+
+
 ### Running the RPKI Validator
 
 At RIPE NCC we are hard at work on the RIPE NCC RPKI Valdator 3. It is not quite ready for a public release yet, but if you want to help us beta test, keep reading! Please let me know what you think at tim_at_ripe.net, or just create an issue here.
 
-The easiest way to get started is by installing [rpki-validator-3.0beta-127.noarch.rpm](https://lirportal.ripe.net/certification/content/static/statistics/validator-3/rpki-validator-3.0beta-127.noarch.rpm) on a RH/Centos 7 test system as follows:
-
-  `sudo rpm -i rpki-validator-3.noarch.rpm`
+The easiest way to get started is by installing RPM on a RH/Centos 7 test system as described above. After installing you will still need to run the following commands to enable and start the validator:
 
   `sudo systemctl enable rpki-validator-3`
 
@@ -14,7 +27,9 @@ You can monitor logs using:
 
   `journalctl -f -u rpki-validator-3`
 
-The validator has no UI at this point. We plan to have one by end of February. For now we just have a REST API. So be prepared for some clicking around! You can browse the documentation for this API at http://localhost:8080/swagger-ui.html#/. (or whatever your real hostname for your test machine is of course..)
+Note that if you update the RPM it will try to restart the validator if it's found to be running.
+
+The validator has no UI at this point. We will have a rudimentary UI around 14 February. For now we just have a REST API. So be prepared for some clicking around! You can browse the documentation for this API at http://localhost:8080/swagger-ui.html#/. (or whatever your real hostname for your test machine is of course..)
 
 By default the validator will have TAs installed for AFRINIC, APNIC, LACNIC, RIPE NCC, but not ARIN. You can add ARIN's TAL (or any other) by uploading files through the API [here](http://localhost:8080/swagger-ui.html#!/trust45anchor45controller/addUsingPOST).
 
@@ -29,11 +44,9 @@ We are currently still working (or planning work) on the following:
 
 ### Running the RTR Server
 
-Install the [rpki-rtr-server-3.0beta-127.noarch.rpm](https://lirportal.ripe.net/certification/content/static/statistics/validator-3/rpki-rtr-server-3.0beta-127.noarch.rpm) on a RH/Centos 7 test server
+The RPKI-RTR is a separate component that allows your routers to get Validated ROA Prefixes. Installation is done much as described above. To start and enable the RPKI-RTR server:
 
-Installation is done much as described above..
-
-Reasoning to use a separate RPM for this component:
+Reasoning to use a separate RPM and daemon for this component:
 * You may not need to run it, if you'd rather use .csv or .json
 * If you do use it, you may want to run multiple instances for redundancy. The RPKI-RTR-Server keeps state if the validator is unavailable
 
