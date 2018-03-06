@@ -10,10 +10,7 @@ You can then install the RPKI Validator and RPKI-RTR server:
 
  `sudo yum install rpki-rtr-server`
 
-Note:
-* we plan to create a 'prod' repository later
-* we don't mean to single out Centos7, but since this is what we use internally it's what we can provide easily at this point
-* we expect that from next week, we can also provide a generic build
+Note we don't mean to single out Centos7, but since this is what we use internally it's what we can provide easily at this point.
 
 
 ### Running the RPKI Validator
@@ -32,7 +29,13 @@ You can monitor logs using:
 
 Note that if you update the RPM it will try to restart the validator if it's found to be running.
 
-The validator has no UI at this point. We will have a rudimentary UI around 14 February. For now we just have a REST API. So be prepared for some clicking around! You can browse the documentation for this API at http://localhost:8080/swagger-ui.html#/. (or whatever your real hostname for your test machine is of course..)
+The validator has a basic UI, accessible here:
+http://localhost:8080/
+
+The UI is still incomplete, and may be broken in places - this is still a beta release. But we are working hard and will have new versions available every week or so.
+
+Alternatively you can explore the REST API here:
+http://localhost:8080/swagger-ui.html#/.
 
 By default the validator will have TAs installed for AFRINIC, APNIC, LACNIC, RIPE NCC, but not ARIN. You can add ARIN's TAL (or any other) by uploading files through the API [here](http://localhost:8080/swagger-ui.html#!/trust45anchor45controller/addUsingPOST).
 
@@ -41,9 +44,10 @@ You can then download the validated ROAs as [export.csv](http://localhost:8080/e
 If you want to see a full list of all validated Trust Anchors, and all RPKI objects found, you can look [here](http://localhost:8080/rpki-objects/), if you're only interested in ROAs look [here](http://localhost:8080/roas/validated) instead.
 
 We are currently still working (or planning work) on the following:
-* UI - expected in February
-* CLI - planned, but no ETA - please let me know if you want to help
 * Local exceptions (SLURM) - planned for March
+* BGP / announcement preview (see the effect of ROAs on routes)
+* CLI - planned, but no ETA - please let me know if you want to help
+
 
 ### Running the RTR Server
 
