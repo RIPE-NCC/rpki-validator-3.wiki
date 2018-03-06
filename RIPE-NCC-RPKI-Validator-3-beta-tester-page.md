@@ -6,7 +6,7 @@ We set up a repository with Centos7 RPMs for beta builds. You can add the reposi
 
 You can then install the RPKI Validator and RPKI-RTR server:
 
- `sudo yum install rpki-validor`
+ `sudo yum install rpki-validator`
 
  `sudo yum install rpki-rtr-server`
 
