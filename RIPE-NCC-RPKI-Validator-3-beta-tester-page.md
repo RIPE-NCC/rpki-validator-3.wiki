@@ -1,4 +1,19 @@
-### Beta Builds
+## Build Pipeline and version
+
+For the moment this project is still in beta state. I.e. we have not done any release yet that we consider production ready. But.. we are making good progress!
+
+We version our releases as follows: 3.X-$buildnumber
+
+So, we actually create new versions of the software for every build of the master branch. We have a development RPM repository (which contains the latest build only) that we use for testing in our internal systems.
+
+Once we are satisfied with a build we promote it to beta state. We do not rebuild the software, this is the same binary and buildnumber as above. Beta versions are available for testing - see below.
+
+When we feel confident with a beta release we will promote it to production state. Again, we will not rebuild the software but just promote the same binary to production. We will also bump the minor release number and commit our code to maven central for people who depend on our java libraries at this point.
+
+
+## Public Beta Builds
+
+### Centos7 RPMs
 
 We set up a repository with Centos7 RPMs for beta builds. You can add the repository to your system as follows:
 
@@ -11,6 +26,19 @@ You can then install the RPKI Validator and RPKI-RTR server:
  `sudo yum install rpki-rtr-server`
 
 Note we don't mean to single out Centos7, but since this is what we use internally it's what we can provide easily at this point.
+
+### Docker
+
+We also set up a docker image here:
+https://hub.docker.com/r/ripencc/rpki-validator-3-docker
+
+This an automated build based on this project:
+https://github.com/RIPE-NCC/rpki-validator-3-docker
+
+### Generic Builds
+
+You can find generic beta builds here:
+https://ftp.ripe.net/tools/rpki/validator3/beta/generic/
 
 
 ### Running the RPKI Validator
