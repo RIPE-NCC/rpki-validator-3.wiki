@@ -19,6 +19,10 @@ We set up a repository with Centos7 RPMs for beta builds. You can add the reposi
 
  `sudo yum-config-manager --add-repo https://ftp.ripe.net/tools/rpki/validator3/beta/centos7/ripencc-rpki-beta.repo`
 
+You may have to install 'yum-utils' first:
+
+ `sudo yum install yum-utils`
+
 You can then install the RPKI Validator and RPKI-RTR server:
 
  `sudo yum install rpki-validator`
@@ -79,7 +83,16 @@ We are currently still working (or planning work) on the following:
 
 ### Running the RTR Server
 
-The RPKI-RTR is a separate component that allows your routers to get Validated ROA Prefixes. Installation is done much as described above. To start and enable the RPKI-RTR server:
+The RPKI-RTR is a separate component that allows your routers to get Validated ROA Prefixes. We do not have a docker container for this yet, but you can install the 'rpki-rtr-server' from the Centos7 beta repository and enable it:
+
+  `sudo systemctl enable rpki-rtr-server`
+  `sudo systemctl start rpki-rtr-server`
+
+And watch logs here:
+  `journalctl -f -u rpki-rtr-server`
+
+Alternatively you can install the generic .tar.gz build from https://ftp.ripe.net/tools/rpki/validator3/beta/generic/
+
 
 Reasoning to use a separate RPM and daemon for this component:
 * You may not need to run it, if you'd rather use .csv or .json
