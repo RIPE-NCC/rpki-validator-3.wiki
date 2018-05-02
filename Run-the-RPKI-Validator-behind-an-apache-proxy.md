@@ -1,6 +1,7 @@
 The following config may be useful to run the validator behind an apache proxy:
 
-`# 
+```
+# 
 # Minimalistic example to use Apache as a proxy to the RPKI Validator
 # allowing to use Apache for handling HTTPS, and using basic authentication
 # to disallow unauthenticated updates.
@@ -24,4 +25,4 @@ The following config may be useful to run the validator behind an apache proxy:
    </Location>
 
 </VirtualHost>
-`
+```
