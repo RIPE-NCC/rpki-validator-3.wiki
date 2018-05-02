@@ -14,7 +14,7 @@ The following config may be useful to run the validator behind an apache proxy:
       AuthType Basic
       AuthBasicProvider file
       AuthUserFile /etc/httpd/passwd/passwords
-      AuthName "None shall pass!"
+      AuthName "Only known users are allowed to make updates"
 
       <LimitExcept GET>
          Require valid-user
@@ -26,3 +26,6 @@ The following config may be useful to run the validator behind an apache proxy:
 
 </VirtualHost>
 ```
+
+
+
