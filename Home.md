@@ -45,6 +45,6 @@ By default the validator will have TAs installed for AFRINIC, APNIC, LACNIC, RIP
 
 You can add download the ARIN TAL [here](https://www.arin.net/resources/rpki/tal.html). Any of the formats will work, but the "RIPE NCC RPKI Validator" one will ensure that the TA will have a friendly name "ARIN". To upload it you can use the following script:
 
-`upload-tal.sh arin-ripevalidator.tal http://localhost:8080/api/trust-anchors/upload`
+`upload-tal.sh arin-ripevalidator.tal http://localhost:8080/`
 
 The script should be in the root folder if you unpacked the generic build, or in /usr/bin if you installed the RPM. The source can be found [here](https://github.com/RIPE-NCC/rpki-validator-3/blob/master/rpki-validator/src/main/resources/packaging/generic/bin/upload-tal.sh).
