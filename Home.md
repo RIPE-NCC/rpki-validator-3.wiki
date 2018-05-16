@@ -19,9 +19,16 @@ The RPKI-RTR server is a separate daemon, that allows routers to connect using t
 
 ## Installation and releases
 
-This project is still in its beta phase, but we expect to have the first production release by late May 2018.
+Upon every commit to master a new version of the RPKI Validator and RTR Server is built. We build these packages only once. The package is then deployed and tested in different stages, and possibly promoted. This way we can be sure that no code changes (and bugs) are introduced when we promote a build to the next stage.
 
-If you want to run a beta release and help us test, please have a look at [beta release installation options](https://github.com/RIPE-NCC/rpki-validator-3/wiki/RIPE-NCC-RPKI-Validator-3-beta-tester-page).
+The first stage is "dev". Releases deployed here are highly volatile. We use this for quick internal testing of features.
+
+The second stage is "beta". Still fairly volatile, but used to test features that should be ready for the next release candidate. If you want [you can help test the latest releases that made it to "beta"](https://github.com/RIPE-NCC/rpki-validator-3/wiki/RIPE-NCC-RPKI-Validator-3-beta-tester-page).
+
+The third stage is "Release Candidate". Releases that are made available here should be stable enough to make it to production next. We have tested them on our side, but [we would really welcome your help](https://github.com/RIPE-NCC/rpki-validator-3/wiki/RIPE-NCC-RPKI-Validator-3-RELEASE-CANDIDATES).
+
+The final stage is "Production". We do not have any production releases yet, but we expect to promote the current Release Candidate to production on Monday 4 June.
+
 
 ## Using the Validator
 
