@@ -1,4 +1,4 @@
-The BETA releases can be very unstable. You are welcome to play with them and feedback is appreciated. But you probably want to test the [RELEASE CANDIDATE](https://github.com/RIPE-NCC/rpki-validator-3/wiki/RIPE-NCC-RPKI-Validator-3-RELEASE-CANDIDATES) instead.
+The BETA releases can be very unstable. You are welcome to play with them and feedback is appreciated. But you probably want to test the latest [RELEASE CANDIDATE](https://github.com/RIPE-NCC/rpki-validator-3/wiki/RIPE-NCC-RPKI-Validator-3-RELEASE-CANDIDATES) instead.
 
 If you do want to run a beta release and help us test you have two installation options:
 
