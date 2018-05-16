@@ -1,6 +1,6 @@
-If you want to run a beta release and help us test you have three installation options:
+If you want to run a beta release and help us test you have two installation options:
 
-1. Centos7 RPM
+## Centos7 RPM
 
 We set up a repository with Centos7 RPMs for beta builds. You can add the repository to your system as follows:
 
@@ -31,7 +31,7 @@ You can monitor the logs:
 
 Note we don't mean to single out Centos7, but since this is what we use internally it's what we can provide easily at this point.
 
-2. Generic build
+## Generic build
 
 You can find generic beta builds here:
 https://ftp.ripe.net/tools/rpki/validator3/beta/generic/
