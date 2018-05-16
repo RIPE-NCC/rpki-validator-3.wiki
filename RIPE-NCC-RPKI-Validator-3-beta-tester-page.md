@@ -31,21 +31,7 @@ You can monitor the logs:
 
 Note we don't mean to single out Centos7, but since this is what we use internally it's what we can provide easily at this point.
 
-2. Docker
-
-We also set up a docker image for the rpki validator (but not the rpki-rtr-server) here:
-https://hub.docker.com/r/ripencc/rpki-validator-3-docker
-
-This an automated build based on this project:
-https://github.com/RIPE-NCC/rpki-validator-3-docker
-
-You can install this image using the following command:
-`docker pull ripencc/rpki-validator-3-docker`
-
-And if you are testing things on a laptop you may then want to do the following:
-`docker run --privileged --name rpkival -p 8080:8080 -d ripencc/rpki-validator-3-docker`
-
-3. Generic build
+2. Generic build
 
 You can find generic beta builds here:
 https://ftp.ripe.net/tools/rpki/validator3/beta/generic/
