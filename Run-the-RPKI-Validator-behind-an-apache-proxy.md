@@ -27,5 +27,7 @@ The following config may be useful to run the validator behind an apache proxy:
 </VirtualHost>
 ```
 
-
-
+You may also need to tweak your local firewall and/or se linux. I have needed the following on a test Centos system:
+```
+setsebool -P httpd_can_network_connect 1
+```
