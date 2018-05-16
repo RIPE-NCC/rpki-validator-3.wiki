@@ -31,8 +31,20 @@ http://localhost:8080/
 Alternatively you can explore the REST API here:
 http://localhost:8080/swagger-ui.html#/.
 
-Note that the Validator uses port 8080 by default for its UI. However, you can change this by editing the "server.port" setting in the "application.properties" file (/etc/rpki-validator-3/application.properties on Centos). You may want to [run the validator behind an apache proxy](https://github.com/RIPE-NCC/rpki-validator-3/wiki/Run-the-RPKI-Validator-behind-an-apache-proxy) if you want HTTPS and/or restrict access.
+## Server PORT and ADDRESS
 
-By default the validator will have TAs installed for AFRINIC, APNIC, LACNIC, RIPE NCC, but not ARIN. You can add download the ARIN TAL [here](https://www.arin.net/resources/rpki/tal.html). Any of the formats will work, but the "RIPE NCC RPKI Validator" one will ensure that the TA will have a friendly name "ARIN". To upload it to the validator use the following command:
+Note that the Validator uses port 8080 by default for its UI. However, you can change this by editing the "server.port" setting in the "application.properties" file (/etc/rpki-validator-3/application.properties on Centos).
 
-`curl -X POST -F "file=@arin-ripevalidator.tal" http://localhost:8080/api/trust-anchors/upload`
+You may want to [run the validator behind an apache proxy](https://github.com/RIPE-NCC/rpki-validator-3/wiki/Run-the-RPKI-Validator-behind-an-apache-proxy) if you want HTTPS and/or restrict access.
+
+You may also want to have the validator bind to localhost only, rather than listen on all IP addresses. You can change this by editing the "server.address" setting in the "application.properties" file.
+
+## Install extra TALs
+
+By default the validator will have TAs installed for AFRINIC, APNIC, LACNIC, RIPE NCC, but not ARIN.
+
+You can add download the ARIN TAL [here](https://www.arin.net/resources/rpki/tal.html). Any of the formats will work, but the "RIPE NCC RPKI Validator" one will ensure that the TA will have a friendly name "ARIN". To upload it you can use the following script:
+
+`upload-tal.sh arin-ripevalidator.tal http://localhost:8080/api/trust-anchors/upload`
+
+The script should be in the root folder if you unpacked the generic build, or in /usr/bin if you installed the RPM. The source can be found [here](https://github.com/RIPE-NCC/rpki-validator-3/blob/master/rpki-validator/src/main/resources/packaging/generic/bin/upload-tal.sh).
