@@ -1,4 +1,6 @@
-If you want to run a beta release and help us test you have two installation options:
+The BETA releases can be very unstable. You are welcome to play with them and feedback is appreciated. But you probably want to test the [RELEASE CANDIDATE](https://github.com/RIPE-NCC/rpki-validator-3/wiki/RIPE-NCC-RPKI-Validator-3-RELEASE-CANDIDATES) instead.
+
+If you do want to run a beta release and help us test you have two installation options:
 
 ## Centos7 RPM
 
@@ -36,4 +38,4 @@ Note we don't mean to single out Centos7, but since this is what we use internal
 You can find generic beta builds here:
 https://ftp.ripe.net/tools/rpki/validator3/beta/generic/
 
-Unpack, and see the README.txt for instructions.
+Unpack, and read [here](https://github.com/RIPE-NCC/rpki-validator-3/wiki/Running-the-generic-builds) about running the generic build.
