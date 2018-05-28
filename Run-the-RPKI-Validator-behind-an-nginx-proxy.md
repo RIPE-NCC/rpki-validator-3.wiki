@@ -2,6 +2,14 @@
 ##### Allowing to use Nginx for handling HTTP/HTTPS, and using basic authentication
 ##### to disallow unauthenticated updates.
 
+## Install Nginx on Centos: (Skip if you already have Nginx installed)
+
+```
+sudo yum install -y epel-release
+sudo yum install -y nginx
+sudo systemctl start nginx
+sudo systemctl enable nginx
+```
 ***
  
 ## HTTP example
@@ -26,7 +34,7 @@ location / {
 ```
 The location can be added on any virtual host in Nginx, or if the server is using only RPKI you can replace nginx.conf location. 
 ***
-## Install LetsEncrypt with Centos
+## Install LetsEncrypt with Centos (Skip if you already have SSL certificate)
 ```
 sudo yum install epel-release
 sudo yum install certbot-nginx
