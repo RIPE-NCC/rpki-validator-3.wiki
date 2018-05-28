@@ -52,9 +52,8 @@ sudo ip6tables -t nat -A PREROUTING -i eth0 -p tcp --dport 323 -j REDIRECT --to-
 sudo ip6tables -A INPUT -i lo -j ACCEPT
 sudo ip6tables -A INPUT -j REJECT
 ip6tables-save > /etc/sysconfig/ip6tables
-
+```
 ###### Add at the end of /etc/rc.local:
-
 ```
 ip6tables-restore < /etc/sysconfig/ip6tables
 ```
