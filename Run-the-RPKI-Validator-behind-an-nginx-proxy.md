@@ -26,6 +26,19 @@ location / {
 ```
 The location can be added on any virtual host in Nginx, or if the server is using only RPKI you can replace nginx.conf location. 
 ***
+## Install LetsEncrypt with Centos
+```
+sudo yum install epel-release
+sudo yum install certbot-nginx
+certbot --nginx -d rpki.example.com
+```
+
+Don't forget to add LetsEncrypt to automated renewal of certificate.
+```
+crontab -e
+15 3 * * * /usr/bin/certbot renew --quiet
+```
+***
 ## HTTPS example using LetsEncrypt with domain
 
 ```
@@ -89,19 +102,4 @@ The HTTPS version will allow only https connections to the server, and any http 
 ```
 htpasswd -c /etc/nginx/.htpasswd youruser
 #SETSOMEHARDPASSWORD
-```
-***
-
-## Install LetsEncrypt with Centos
-```
-sudo yum install epel-release
-sudo yum install certbot-nginx
-certbot --nginx -d rpki.example.com
-```
-
-Don't forget to add LetsEncrypt to automated renewal of certificate.
-
-```
-crontab -e
-15 3 * * * /usr/bin/certbot renew --quiet
 ```
