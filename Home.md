@@ -48,7 +48,7 @@ http://localhost:8080/swagger-ui.html#/.
 
 Note that the Validator uses port 8080 by default for its UI. However, you can change this by editing the "server.port" setting in the "application.properties" file (/etc/rpki-validator-3/application.properties on Centos).
 
-You may want to [run the validator behind an apache proxy](https://github.com/RIPE-NCC/rpki-validator-3/wiki/Run-the-RPKI-Validator-behind-an-apache-proxy) if you want HTTPS and/or restrict access.
+You may want to [run the validator behind an apache proxy](https://github.com/RIPE-NCC/rpki-validator-3/wiki/Run-the-RPKI-Validator-behind-an-apache-proxy) or [run the validator behind an Nginx proxy](https://github.com/RIPE-NCC/rpki-validator-3/wiki/Run-the-RPKI-Validator-behind-an-nginx-proxy) if you want HTTPS and/or restrict access.
 
 You may also want to have the validator bind to localhost only, rather than listen on all IP addresses. You can change this by editing the "server.address" setting in the "application.properties" file.
 
