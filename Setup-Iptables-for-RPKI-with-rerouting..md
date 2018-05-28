@@ -54,6 +54,7 @@ sudo ip6tables -A INPUT -j REJECT
 ip6tables-save > /etc/sysconfig/ip6tables
 
 ###### Add at the end of /etc/rc.local:
+
 ```
 ip6tables-restore < /etc/sysconfig/ip6tables
 ```
