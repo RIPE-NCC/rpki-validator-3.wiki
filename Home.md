@@ -36,15 +36,6 @@ The third stage is "Release Candidate". Releases that are made available here sh
 The final stage is "Production". We do not have any production releases yet, but we expect to promote the current Release Candidate to production on Monday 4 June.
 
 
-## Using the Validator
-
-
-The Validator has a UI, accessible here:
-http://localhost:8080/
-
-Alternatively you can explore the REST API here:
-http://localhost:8080/swagger-ui.html#/.
-
 ## Server PORT and ADDRESS
 
 **NOTE: By default the validator and rpki-rtr server are configured to listen on localhost ONLY**
@@ -52,6 +43,12 @@ http://localhost:8080/swagger-ui.html#/.
 You can change this by editing the "server.address" setting in the "application.properties" file. If you do, then we recommend that you make sure that your server is not accessible on the public internet. You may also want to set up an [apache](https://github.com/RIPE-NCC/rpki-validator-3/wiki/Run-the-RPKI-Validator-behind-an-apache-proxy) or [Nginx](https://github.com/RIPE-NCC/rpki-validator-3/wiki/Run-the-RPKI-Validator-behind-an-nginx-proxy) proxy if you want HTTPS and/or restrict access.
 
 Note that the Validator uses port 8080 by default for its UI. However, you can change this by editing the "server.port" setting in the "application.properties" file (/etc/rpki-validator-3/application.properties on Centos).
+
+Once set up you can access the Validator UI, accessible here:
+http://localhost:8080/
+
+Alternatively you can explore the REST API here:
+http://localhost:8080/swagger-ui.html#/.
 
 ## Install extra TALs
 
