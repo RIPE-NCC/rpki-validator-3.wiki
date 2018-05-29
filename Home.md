@@ -38,6 +38,7 @@ The final stage is "Production". We do not have any production releases yet, but
 
 ## Using the Validator
 
+
 The Validator has a UI, accessible here:
 http://localhost:8080/
 
@@ -46,11 +47,11 @@ http://localhost:8080/swagger-ui.html#/.
 
 ## Server PORT and ADDRESS
 
+**NOTE: By default the validator and rpki-rtr server are configured to listen on localhost ONLY**
+
+You can change this by editing the "server.address" setting in the "application.properties" file. If you do, then we recommend that you make sure that your server is not accessible on the public internet. You may also want to set up an [apache](https://github.com/RIPE-NCC/rpki-validator-3/wiki/Run-the-RPKI-Validator-behind-an-apache-proxy) or [Nginx](https://github.com/RIPE-NCC/rpki-validator-3/wiki/Run-the-RPKI-Validator-behind-an-nginx-proxy) proxy if you want HTTPS and/or restrict access.
+
 Note that the Validator uses port 8080 by default for its UI. However, you can change this by editing the "server.port" setting in the "application.properties" file (/etc/rpki-validator-3/application.properties on Centos).
-
-You may want to [run the validator behind an apache proxy](https://github.com/RIPE-NCC/rpki-validator-3/wiki/Run-the-RPKI-Validator-behind-an-apache-proxy) or [run the validator behind an Nginx proxy](https://github.com/RIPE-NCC/rpki-validator-3/wiki/Run-the-RPKI-Validator-behind-an-nginx-proxy) if you want HTTPS and/or restrict access.
-
-You may also want to have the validator bind to localhost only, rather than listen on all IP addresses. You can change this by editing the "server.address" setting in the "application.properties" file.
 
 ## Install extra TALs
 
