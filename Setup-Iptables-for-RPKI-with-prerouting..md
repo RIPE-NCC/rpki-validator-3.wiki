@@ -11,6 +11,7 @@ sudo iptables -A INPUT -s 192.168.3.0/24 -j ACCEPT
 ```
 sudo iptables -A INPUT -m state --state RELATED,ESTABLISHED -j ACCEPT
 sudo iptables -A INPUT -p icmp -j ACCEPT
+sudo iptables -I INPUT -p tcp -m tcp --dport 80 -j ACCEPT
 sudo iptables -I INPUT -p tcp -m tcp --dport 443 -j ACCEPT
 sudo iptables -I INPUT -p tcp -m tcp --dport 323 -j ACCEPT
 sudo iptables -t nat -A PREROUTING -i eth0 -p tcp --dport 323 -j REDIRECT --to-port 8323
@@ -46,6 +47,7 @@ sudo ip6tables -A INPUT -s 2001:d00::/24 -j ACCEPT
 ```
 sudo ip6tables -A INPUT -m state --state RELATED,ESTABLISHED -j ACCEPT
 sudo ip6tables -A INPUT -p icmp -j ACCEPT
+sudo ip6tables -I INPUT -p tcp -m tcp --dport 80 -j ACCEPT
 sudo ip6tables -I INPUT -p tcp -m tcp --dport 443 -j ACCEPT
 sudo ip6tables -I INPUT -p tcp -m tcp --dport 323 -j ACCEPT
 sudo ip6tables -t nat -A PREROUTING -i eth0 -p tcp --dport 323 -j REDIRECT --to-port 8323
