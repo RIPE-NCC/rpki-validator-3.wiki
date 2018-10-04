@@ -33,7 +33,7 @@ The second stage is "beta". Still fairly volatile, but used to test features tha
 
 The third stage is "Release Candidate". Releases that are made available here should be stable enough to make it to production next. We have tested them on our side, but [we would really welcome your help](https://github.com/RIPE-NCC/rpki-validator-3/wiki/RIPE-NCC-RPKI-Validator-3-RELEASE-CANDIDATES).
 
-The final stage is "Production". We do not have any production releases yet, but we expect to promote the current Release Candidate to production on Monday 4 June.
+The final stage is "Production". More information about production releases [here](https://github.com/RIPE-NCC/rpki-validator-3/wiki/RIPE-NCC-RPKI-Validator-3-Production).
 
 
 ## Server PORT and ADDRESS
