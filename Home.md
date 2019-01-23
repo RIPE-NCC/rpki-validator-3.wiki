@@ -60,4 +60,4 @@ You can add download the ARIN TAL [here](https://www.arin.net/resources/rpki/tal
 
 The script should be in the root folder if you unpacked the generic build, or in /usr/bin if you installed the RPM. The source can be found [here](https://github.com/RIPE-NCC/rpki-validator-3/blob/master/rpki-validator/src/main/resources/packaging/generic/bin/upload-tal.sh).
 
-Alternatively, you can put extra TAL files to the `preconfigured-tals` directory of the RPKI Validator installation. This directory is scanned on the start and all the parseable TALs are picked up for validation. For CentOS installation the directory is `/var/lib/rpki-validator-3/preconfigured-tals/`.
+Alternatively, you can put extra TAL files to the `preconfigured-tals` directory of the RPKI Validator installation. This directory is scanned on the start and all the parseable TALs are picked up for validation. For RPM installation the directory is `/var/lib/rpki-validator-3/preconfigured-tals/`.
