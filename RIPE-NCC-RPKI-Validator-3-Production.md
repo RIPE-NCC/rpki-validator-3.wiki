@@ -1,10 +1,18 @@
-The production release.
+# The production release.
 
 You have the following options:
 
-Centos## 7 RPM
+* [CentOS RPM](#CentOS-7)
 
-We set up a repository with Centos7 RPMs for Prod builds. You can add the repository to your system as follows:
+* [Debian deb](#Debian)
+
+* [Docker image](#Docker-image)
+
+* [Generic build](#Generic-build)
+
+# CentOS 7
+
+We set up a repository with CentOS 7 RPMs for Prod builds. You can add the repository to your system as follows:
 
 ```
 sudo yum-config-manager --add-repo https://ftp.ripe.net/tools/rpki/validator3/prod/centos7/ripencc-rpki-prod.repo
@@ -43,9 +51,42 @@ journalctl -f -u rpki-validator-3
 journalctl -f -u rpki-rtr-server
 ```
 
-Note we don't mean to single out Centos7, but since this is what we use internally it's what we can provide easily at this point.
+# Debian
 
-## Generic build
+The Debian packages for rpki-validator and rpki-rtr server can be found here: https://ftp.ripe.net/ripe/tools/rpki/validator3/prod/deb/
+Download the suitable package and proceed with the installation.
+
+RPKI Validator:
+```
+sudo apt install ./rpki-validator-3-latest.deb
+```
+RPKI-RTR server:
+```
+sudo apt install ./rpki-validator-3-latest.deb
+```
+
+Then run and enable the services:
+```
+sudo systemctl enable rpki-validator-3 
+sudo systemctl start rpki-validator-3
+```
+```
+sudo systemctl enable rpki-rtr-server 
+sudo systemctl start rpki-rtr-server
+```
+
+You can monitor the logs: 
+```
+journalctl -f -u rpki-validator-3 
+journalctl -f -u rpki-rtr-server
+```
+
+# Docker image
+
+More info here: https://hub.docker.com/r/ripencc/rpki-validator-3-docker
+
+
+# Generic build
 
 You can find generic Prod builds here: https://ftp.ripe.net/tools/rpki/validator3/prod/generic/
 
