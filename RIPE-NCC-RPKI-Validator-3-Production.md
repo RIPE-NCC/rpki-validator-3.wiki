@@ -1,16 +1,13 @@
-# The production release.
+# The production releases
 
 You have the following options:
 
 * [CentOS RPM](#CentOS-7)
-
 * [Debian deb](#Debian)
-
 * [Docker image](#Docker-image)
-
 * [Generic build](#Generic-build)
 
-# CentOS 7
+## CentOS 7
 
 We set up a repository with CentOS 7 RPMs for Prod builds. You can add the repository to your system as follows:
 
@@ -51,7 +48,7 @@ journalctl -f -u rpki-validator-3
 journalctl -f -u rpki-rtr-server
 ```
 
-# Debian
+## Debian
 
 The Debian packages for rpki-validator and rpki-rtr server can be found here: https://ftp.ripe.net/ripe/tools/rpki/validator3/prod/deb/
 Download the suitable package and proceed with the installation.
@@ -81,12 +78,12 @@ journalctl -f -u rpki-validator-3
 journalctl -f -u rpki-rtr-server
 ```
 
-# Docker image
+## Docker image
 
 More info here: https://hub.docker.com/r/ripencc/rpki-validator-3-docker
 
 
-# Generic build
+## Generic build
 
 You can find generic Prod builds here: https://ftp.ripe.net/tools/rpki/validator3/prod/generic/
 
