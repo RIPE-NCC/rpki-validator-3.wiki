@@ -3,7 +3,7 @@
 You have the following options:
 
 * [CentOS RPM](#CentOS-7)
-* [Debian deb](#Debian)
+* [Debian package](#Debian-package)
 * [Docker image](#Docker-image)
 * [Generic build](#Generic-build)
 
@@ -48,7 +48,7 @@ journalctl -f -u rpki-validator-3
 journalctl -f -u rpki-rtr-server
 ```
 
-## Debian
+## Debian package
 
 The Debian packages for rpki-validator and rpki-rtr server can be found here: https://ftp.ripe.net/ripe/tools/rpki/validator3/prod/deb/
 
