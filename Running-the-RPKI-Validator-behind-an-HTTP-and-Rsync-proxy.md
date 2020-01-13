@@ -7,7 +7,7 @@ rpki.validator.http.proxy.host=<your_http_proxy_hostname_or_ip>
 rpki.validator.http.proxy.port=<your_http_proxy_port>
 ```
 
-The same works for rsync proxy
+Similar properties can be set for rsync proxy.
 ```
 rpki.validator.rsync.proxy.host=<your_rsync_proxy_hostname_or_ip>
 rpki.validator.rsync.proxy.port=<your_rsync_proxy_port>
