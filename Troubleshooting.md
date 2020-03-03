@@ -8,7 +8,11 @@ In order to reset the state of the validator one should do the following:
 sudo systemctl stop rpki-validator-3
 sudo systemctl stop rpki-rtr-server
 
+# Remove the Xodus database
 sudo rm -Rf /var/lib/rpki-validator-3/db/*
+
+# If needed, add the ARIN TAL
+# cp arin-ripevalidator.tal /var/lib/rpki-validator-3/preconfigured-tals/
 
 sudo systemctl start rpki-validator-3
 sudo systemctl start rpki-rtr-server
