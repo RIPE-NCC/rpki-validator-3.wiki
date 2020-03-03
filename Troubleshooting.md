@@ -18,3 +18,4 @@ sudo systemctl start rpki-validator-3
 sudo systemctl start rpki-rtr-server
 ```
 
+Normally, it should take a few minutes for the validator to fill in the local database and validate all the objects.
