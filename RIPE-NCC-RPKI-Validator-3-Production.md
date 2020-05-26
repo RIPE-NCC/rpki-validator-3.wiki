@@ -50,7 +50,7 @@ journalctl -f -u rpki-rtr-server
 
 ## Debian package
 
-The Debian packages for rpki-validator and rpki-rtr server can be found here: https://ftp.ripe.net/ripe/tools/rpki/validator3/prod/deb/
+The Debian packages for rpki-validator and rpki-rtr-server can be found here: https://ftp.ripe.net/ripe/tools/rpki/validator3/prod/deb/
 
 Download the suitable package and proceed with the installation.
 
@@ -60,7 +60,7 @@ sudo apt install ./rpki-validator-3-latest.deb
 ```
 RPKI-RTR server:
 ```
-sudo apt install ./rpki-validator-3-latest.deb
+sudo apt install ./rpki-rtr-server-latest.deb
 ```
 
 Then run and enable the services:
