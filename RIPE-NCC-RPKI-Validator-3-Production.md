@@ -1,6 +1,6 @@
 # The production releases
 
-You have the following options:
+We provide the following packages for installation:
 
 * [CentOS RPM](#CentOS-7)
 * [Debian package](#Debian-package)
