@@ -7,7 +7,7 @@ There are two application properties files provided, `applications-default.prope
 
 The first file provides defaults, that will be overwritten whenever there is upgrade of installation. We use this to provide defaults for (new) configuration variables. Meanwhile changes on the second file, which is meant for user configuration will be preserved.
 
-**A property in `application.properties` overrides the same property from `application-defaults.properties`**. User configuration needs to be in `application.properties`.
+**A property in `application.properties` overrides the same property from `application-defaults.properties`**. Your custom configuration needs to be placed in `application.properties` (or it will be overwritten on upgrade).
 
 The second file will take precedence, and overrides settings on the application-defaults.properties. For example, if application-defaults properties contains the following line:
 
