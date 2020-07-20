@@ -5,7 +5,9 @@ There are two application properties files provided, `applications-default.prope
 -rw-r--r--. 1 root root 3292 Jul 20 08:51 application.properties
 ```
 
-The first file provides defaults, that will be overwritten whenever there is upgrade of installation, in case we provide new configuration variables. Meanwhile changes on the second file, which is meant for user configuration will be preserved.
+The first file provides defaults, that will be overwritten whenever there is upgrade of installation. We use this to provide defaults for (new) configuration variables. Meanwhile changes on the second file, which is meant for user configuration will be preserved.
+
+**A property in `application.properties` overrides the same property from `application-defaults.properties`**. User configuration needs to be in `application.properties`.
 
 The second file will take precedence, and overrides settings on the application-defaults.properties. For example, if application-defaults properties contains the following line:
 
