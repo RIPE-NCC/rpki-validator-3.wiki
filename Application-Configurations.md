@@ -18,7 +18,7 @@ And the application.properties contains the following line:
 
 ```
 jvm.mem.initial=512m       # -Xms jvm option -> initial memory claimed by the jvm
-jvm.mem.maximum=1024m # -Xmx jvm option -> maximum memory for the jvm
+jvm.mem.maximum=1024m      # -Xmx jvm option -> maximum memory for the jvm
 ```
 
 RPKI validator will be running with the following options:
