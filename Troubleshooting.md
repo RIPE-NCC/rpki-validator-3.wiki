@@ -67,3 +67,25 @@ $ curl http://localhost:9176/api/objects/validated
     }, {
 <...>
 ```
+
+# Allowing connections to the validator and rtr server
+
+Both the validator and the rtr-server have a setting that controls which hosts
+are allowed to connect to them.
+
+By default this is set to localhost. This is set using `server.address` in `/etc/rpki-validator-3/application.properties` for the validator, and with `server.address` and `rtr.server.address` in `/etc/rpki-rtr-server/application.properties` for the rtr server.
+To allow all IPv4 addresses to connect, adjust the configurationto listen on all IPs (0.0.0.0 instead of 127.0.0.1) and restart the services.
+
+To validate that it is listening on all IP's you can check it for the validator using:
+```
+$  grep address /etc/rpki-validator-3/application.properties
+# specifying a different IP address
+server.address=0.0.0.0
+```
+And for the rtr server by running:
+```
+$  grep address /etc/rpki-rtr-server/application.properties
+# specifying a different IP address
+server.address=0.0.0.0
+rtr.server.address=0.0.0.0
+```
