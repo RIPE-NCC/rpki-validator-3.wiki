@@ -48,6 +48,14 @@ journalctl -f -u rpki-validator-3
 journalctl -f -u rpki-rtr-server
 ```
 
+By default the validator and rtr server will only listen on localhost. If you want to allow remote connections, adjust `server.address` in `/etc/rpki-validator-3/application.properties` and `server.address` and `rtr.server.address` in `/etc/rpki-rtr-server/application.properties`
+
+If you want to allow connections from **all** hosts you can edit this in one step using sed:
+```
+sudo sed -i 's/\(server.address\)=localhost/\1=0.0.0.0/g' /etc/rpki-validator-3/application.properties
+sudo sed -i 's/\(.*\)\.address=localhost/\1.address=0.0.0.0/g' /etc/rpki-rtr-server/application.properties
+```
+
 ## Debian package
 
 The Debian packages for rpki-validator and rpki-rtr-server can be found here: https://ftp.ripe.net/ripe/tools/rpki/validator3/prod/deb/
@@ -77,6 +85,14 @@ You can monitor the logs:
 ```
 journalctl -f -u rpki-validator-3 
 journalctl -f -u rpki-rtr-server
+```
+
+By default the validator and rtr server will only listen on localhost. If you want to allow remote connections, adjust `server.address` in `/etc/rpki-validator-3/application.properties` and `server.address` and `rtr.server.address` in `/etc/rpki-rtr-server/application.properties`
+
+If you want to allow connections from **all** hosts you can edit this in one step using sed:
+```
+sudo sed -i 's/\(server.address\)=localhost/\1=0.0.0.0/g' /etc/rpki-validator-3/application.properties
+sudo sed -i 's/\(.*\)\.address=localhost/\1.address=0.0.0.0/g' /etc/rpki-rtr-server/application.properties
 ```
 
 ## Docker image
