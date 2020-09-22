@@ -97,11 +97,11 @@ sudo sed -i 's/\(.*\)\.address=localhost/\1.address=0.0.0.0/g' /etc/rpki-rtr-ser
 
 ## Docker image
 
-More info here: https://hub.docker.com/r/ripencc/rpki-validator-3-docker
-
+Information on the docker image for the validator is available at the repository for the [ripencc/rpki-validator-3 image](https://hub.docker.com/r/ripencc/rpki-validator-3).
+The image for the rtr server is [ripencc/rpki-rtr-server](https://hub.docker.com/r/ripencc/rpki-rtr-server).
 
 ## Generic build
 
-You can find generic Prod builds here: https://ftp.ripe.net/tools/rpki/validator3/prod/generic/
+You can find generic production builds here: https://ftp.ripe.net/tools/rpki/validator3/prod/generic/
 
 Unpack, and read [here](https://github.com/RIPE-NCC/rpki-validator-3/wiki/Running-the-generic-builds) about running the generic build.
